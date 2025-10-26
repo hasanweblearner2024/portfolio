@@ -1,0 +1,2294 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium glass design and installation company - Browse 4000+ projects across 20 categories including facades, railings, shower enclosures, and custom glass solutions">
+    <meta name="keywords" content="glass design, glass installation, commercial glass, residential glass, custom glass solutions">
+    <meta name="author" content="Elite Glass Works">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://eliteglassworks.com/">
+    <meta property="og:title" content="Elite Glass Works - Premium Glass Design & Installation">
+    <meta property="og:description" content="Transform your space with luxury glass solutions. 15+ years experience, 4000+ projects completed.">
+    <meta property="og:image" content="https://eliteglassworks.com/assets/images/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://eliteglassworks.com/">
+    <meta property="twitter:title" content="Elite Glass Works - Premium Glass Design">
+    
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="apple-touch-icon" href="/assets/images/icon-192.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    
+    <title>Elite Glass Works - Premium Glass Design & Installation Portfolio</title>
+    
+    <!-- Preload -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    
+    <style>
+        /* ===== CSS VARIABLES ===== */
+        
+        :root {
+             --spacing-sm: 12px;
+  --spacing-md: 20px;
+  --border-radius: 50%;
+  --color-accent: #00b4d8;
+            --color-primary: #0f172a;
+            --color-secondary: #1e293b;
+            --color-accent: #3b82f6;
+            --color-accent-light: #60a5fa;
+            --color-success: #22c55e;
+            --color-text: #334155;
+            --color-text-light: #64748b;
+            --color-bg: #ffffff;
+            --color-bg-alt: #f8fafc;
+            --color-border: #e2e8f0;
+            --spacing-xs: 0.5rem;
+            --spacing-sm: 1rem;
+            --spacing-md: 1.5rem;
+            --spacing-lg: 2rem;
+            --spacing-xl: 3rem;
+            --spacing-2xl: 4rem;
+            --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --font-size-sm: 0.875rem;
+            --font-size-base: 1rem;
+            --font-size-lg: 1.125rem;
+            --font-size-xl: 1.25rem;
+            --font-size-2xl: 1.5rem;
+            --font-size-3xl: 2rem;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            --transition-base: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+            --container-max: 1400px;
+            --header-height: 80px;
+            --border-radius: 12px;
+            --border-radius-lg: 20px;
+        }
+
+        [data-theme="dark"] {
+            --color-text: #e2e8f0;
+            --color-text-light: #94a3b8;
+            --color-bg: #0f172a;
+            --color-bg-alt: #1e293b;
+            --color-border: #334155;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        /* ===== BASE ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: var(--font-body);
+            font-size: var(--font-size-base);
+            line-height: 1.6;
+            color: var(--color-text);
+            background: var(--color-bg);
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+            border: none;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: var(--container-max);
+            margin: 0 auto;
+            padding: 0 var(--spacing-lg);
+        }
+
+        /* ===== HEADER ===== */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: var(--spacing-md) 0;
+            transition: all var(--transition-base);
+            background: transparent;
+        }
+
+        .header.scrolled {
+            background: rgba(15, 23, 42, 0.98);
+            backdrop-filter: blur(20px);
+            box-shadow: var(--shadow-lg);
+            padding: var(--spacing-sm) 0;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: var(--spacing-lg);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            font-size: var(--font-size-xl);
+            font-weight: 700;
+            color: white;
+        }
+
+        .logo-icon {
+            width: 44px;
+            height: 44px;
+            background: linear-gradient(135deg, var(--color-accent), var(--color-accent-light));
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-xl);
+        }
+
+        .nav-list {
+            display: flex;
+            list-style: none;
+            gap: var(--spacing-xl);
+            align-items: center;
+        }
+
+        .nav-link {
+            color: white;
+            font-weight: 500;
+            font-size: var(--font-size-sm);
+            padding: var(--spacing-xs) 0;
+            position: relative;
+            transition: color var(--transition-base);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: var(--color-accent);
+            transition: all var(--transition-base);
+            transform: translateX(-50%);
+        }
+
+        .nav-link:hover::after,
+        .nav-link:focus::after {
+            width: 100%;
+        }
+
+        .theme-controls {
+            display: flex;
+            gap: var(--spacing-sm);
+            align-items: center;
+        }
+
+        .theme-toggle,
+        .contrast-toggle {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: all var(--transition-base);
+        }
+
+        .theme-toggle:hover,
+        .contrast-toggle:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .btn-cta {
+            padding: 0.7rem 1.8rem;
+            background: linear-gradient(135deg, var(--color-accent), var(--color-accent-light));
+            color: white;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: var(--font-size-sm);
+            transition: all var(--transition-base);
+        }
+
+        .btn-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.4);
+        }
+
+        .mobile-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .mobile-toggle span {
+            width: 24px;
+            height: 2px;
+            background: white;
+            transition: all var(--transition-base);
+        }
+
+        .mobile-toggle.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+
+        .mobile-toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .mobile-toggle.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -7px);
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            height: 100vh;
+            min-height: 600px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .hero-slider {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+        }
+
+        .hero-slide {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+
+        .hero-slide.active {
+            opacity: 1;
+        }
+
+        .hero-slide::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.5), rgba(30, 41, 59, 0.85));
+        }
+
+        .hero-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            color: white;
+            max-width: 700px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+            background: rgba(59, 130, 246, 0.15);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            font-size: var(--font-size-sm);
+            font-weight: 500;
+            margin-bottom: var(--spacing-lg);
+            animation: fadeInUp 0.8s ease;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 7vw, 5rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: var(--spacing-md);
+            letter-spacing: -2px;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+
+        .hero-gradient-text {
+            background: linear-gradient(135deg, white, var(--color-accent-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: clamp(1.1rem, 2vw, 1.3rem);
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: var(--spacing-xl);
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: var(--spacing-md);
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease 0.6s both;
+        }
+
+        .btn {
+            padding: 1.1rem 2.5rem;
+            border-radius: 50px;
+            font-size: var(--font-size-base);
+            font-weight: 600;
+            transition: all var(--transition-base);
+            display: inline-flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--color-accent), var(--color-accent-light));
+            color: white;
+            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(59, 130, 246, 0.5);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .hero-controls {
+            position: absolute;
+            bottom: var(--spacing-xl);
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: var(--spacing-sm);
+            z-index: 3;
+        }
+
+        .hero-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            border: 2px solid transparent;
+            transition: all var(--transition-base);
+            cursor: pointer;
+        }
+
+        .hero-dot.active {
+            background: white;
+            border-color: var(--color-accent);
+            transform: scale(1.2);
+        }
+
+        /* ===== SEARCH ===== */
+        .search-section {
+            background: var(--color-bg);
+            padding: var(--spacing-lg) 0;
+            box-shadow: var(--shadow-md);
+            position: sticky;
+            top: var(--header-height);
+            z-index: 900;
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .search-container {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: var(--spacing-md);
+            align-items: center;
+        }
+
+        .search-wrapper {
+            position: relative;
+            max-width: 600px;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 1rem 1.5rem 1rem 3.5rem;
+            border: 2px solid var(--color-border);
+            border-radius: 50px;
+            font-size: var(--font-size-base);
+            background: var(--color-bg);
+            color: var(--color-text);
+            transition: all var(--transition-base);
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: var(--color-accent);
+            box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 1.5rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--color-text-light);
+        }
+
+        .filter-controls {
+            display: flex;
+            gap: var(--spacing-sm);
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.8rem 1.5rem;
+            background: var(--color-bg-alt);
+            border: 2px solid var(--color-border);
+            border-radius: 50px;
+            color: var(--color-text);
+            font-weight: 600;
+            font-size: var(--font-size-sm);
+            transition: all var(--transition-base);
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+        }
+
+        .filter-btn:hover {
+            border-color: var(--color-accent);
+            color: var(--color-accent);
+        }
+
+        .filter-btn.active {
+            background: linear-gradient(135deg, var(--color-accent), var(--color-accent-light));
+            color: white;
+            border-color: var(--color-accent);
+        }
+
+        /* ===== CATEGORIES ===== */
+        .categories-section {
+            padding: var(--spacing-2xl) 0;
+            background: linear-gradient(180deg, var(--color-bg), var(--color-bg-alt));
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto var(--spacing-2xl);
+        }
+
+        .section-label {
+            display: inline-block;
+            padding: 0.5rem 1.2rem;
+            background: rgba(59, 130, 246, 0.1);
+            color: var(--color-accent);
+            border-radius: 50px;
+            font-size: var(--font-size-sm);
+            font-weight: 600;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 800;
+            color: var(--color-text);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .section-desc {
+            font-size: var(--font-size-lg);
+            color: var(--color-text-light);
+        }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: var(--spacing-lg);
+        }
+
+        .category-card {
+            background: var(--color-bg);
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-base);
+            cursor: pointer;
+            border: 1px solid var(--color-border);
+        }
+
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .category-image {
+            position: relative;
+            height: 280px;
+            overflow: hidden;
+            background: var(--color-bg-alt);
+        }
+
+        .category-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s;
+        }
+
+        .category-card:hover .category-image img {
+            transform: scale(1.1);
+        }
+
+        .category-badge {
+            position: absolute;
+            top: var(--spacing-md);
+            right: var(--spacing-md);
+            background: rgba(59, 130, 246, 0.95);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: var(--font-size-sm);
+            font-weight: 600;
+        }
+
+        .category-content {
+            padding: var(--spacing-lg);
+        }
+
+        .category-title {
+            font-size: var(--font-size-xl);
+            font-weight: 700;
+            color: var(--color-text);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .category-desc {
+            color: var(--color-text-light);
+            font-size: var(--font-size-sm);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .category-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: var(--spacing-md);
+            border-top: 1px solid var(--color-border);
+        }
+
+        .category-meta {
+            color: var(--color-text-light);
+            font-size: var(--font-size-sm);
+        }
+
+        .category-arrow {
+            width: 40px;
+            height: 40px;
+            background: var(--color-bg-alt);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-accent);
+            transition: all var(--transition-base);
+        }
+
+        .category-card:hover .category-arrow {
+            background: linear-gradient(135deg, var(--color-accent), var(--color-accent-light));
+            color: white;
+            transform: translateX(5px);
+        }
+
+        /* ===== MODAL ===== */
+        .modal {
+            position: fixed;
+            inset: 0;
+            background: var(--color-bg);
+            z-index: 3000;
+            display: none;
+            overflow-y: auto;
+        }
+
+        .modal.active {
+            display: block;
+        }
+
+        .modal-header {
+            position: sticky;
+            top: 0;
+            background: var(--color-bg);
+            border-bottom: 1px solid var(--color-border);
+            padding: var(--spacing-lg);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 10;
+            backdrop-filter: blur(20px);
+        }
+
+        .modal-title {
+            font-size: var(--font-size-2xl);
+            font-weight: 700;
+            color: var(--color-text);
+        }
+
+        .modal-close {
+            width: 45px;
+            height: 45px;
+            background: var(--color-bg-alt);
+            border: 1px solid var(--color-border);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all var(--transition-base);
+            color: var(--color-text);
+        }
+
+        .modal-close:hover {
+            background: #ef4444;
+            color: white;
+            transform: rotate(90deg);
+        }
+
+        .gallery-container {
+            padding: var(--spacing-xl);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: var(--spacing-md);
+        }
+
+        .gallery-item {
+            position: relative;
+            aspect-ratio: 1;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            background: var(--color-bg-alt);
+            cursor: pointer;
+            border: 1px solid var(--color-border);
+            transition: all var(--transition-base);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .gallery-item-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+            display: flex;
+            align-items: flex-end;
+            padding: var(--spacing-md);
+            opacity: 0;
+            transition: opacity var(--transition-base);
+        }
+
+        .gallery-item:hover .gallery-item-overlay {
+            opacity: 1;
+        }
+
+        .gallery-item-id {
+            color: white;
+            font-weight: 600;
+        }
+
+        .loading-spinner {
+            display: flex;
+            justify-content: center;
+            padding: var(--spacing-xl);
+        }
+
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 4px solid var(--color-border);
+            border-top-color: var(--color-accent);
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+
+        /* ===== LIGHTBOX ===== */
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.98);
+            z-index: 4000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: var(--spacing-lg);
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox-wrapper {
+            max-width: 1400px;
+            width: 100%;
+            position: relative;
+        }
+
+        .lightbox-image-container {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .lightbox-img {
+            max-width: 100%;
+            max-height: 75vh;
+            border-radius: var(--border-radius-lg);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+            transition: transform var(--transition-base);
+        }
+
+        .lightbox-img.zoomed {
+            transform: scale(1.5);
+        }
+
+        .lightbox-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 60px;
+            height: 60px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: white;
+            font-size: 1.5rem;
+            transition: all var(--transition-base);
+        }
+
+        .lightbox-nav:hover {
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .lightbox-nav.prev { left: -80px; }
+        .lightbox-nav.next { right: -80px; }
+
+        .lightbox-close {
+            position: absolute;
+            top: -70px;
+            right: 0;
+            width: 55px;
+            height: 55px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: white;
+            font-size: 1.5rem;
+            transition: all var(--transition-base);
+        }
+
+        .lightbox-close:hover {
+            background: #ef4444;
+        }
+
+        .lightbox-toolbar {
+            position: absolute;
+            top: -70px;
+            left: 0;
+            display: flex;
+            gap: var(--spacing-sm);
+        }
+
+        .lightbox-tool-btn {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: white;
+            transition: all var(--transition-base);
+        }
+
+        .lightbox-tool-btn:hover {
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .lightbox-info {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: var(--border-radius-lg);
+            padding: var(--spacing-lg);
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: var(--spacing-lg);
+        }
+
+        .lightbox-details h3 {
+            color: white;
+            font-size: var(--font-size-xl);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .lightbox-details p {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .lightbox-actions {
+            display: flex;
+            gap: var(--spacing-sm);
+        }
+
+        .lightbox-btn {
+            padding: 0.9rem 1.8rem;
+            background: rgba(59, 130, 246, 0.9);
+            color: white;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+            transition: all var(--transition-base);
+        }
+
+        .lightbox-btn:hover {
+            background: var(--color-accent);
+        }
+
+        .lightbox-btn.whatsapp {
+            background: rgba(37, 211, 102, 0.9);
+        }
+
+        .lightbox-btn.whatsapp:hover {
+            background: #25D366;
+        }
+
+        /* ===== DETAILS MODAL ===== */
+        .details-modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 5000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: var(--spacing-lg);
+            overflow-y: auto;
+        }
+
+        .details-modal.active {
+            display: flex;
+        }
+
+        .details-content {
+            background: var(--color-bg);
+            border-radius: var(--border-radius-lg);
+            max-width: 1000px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .details-header {
+            background: linear-gradient(135deg, var(--color-accent), var(--color-accent-light));
+            color: white;
+            padding: var(--spacing-xl);
+            border-radius: var(--border-radius-lg) var(--border-radius-lg) 0 0;
+            position: relative;
+        }
+
+        .details-header h2 {
+            font-size: var(--font-size-3xl);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .details-close {
+            position: absolute;
+            top: var(--spacing-lg);
+            right: var(--spacing-lg);
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: white;
+            transition: all var(--transition-base);
+        }
+
+        .details-close:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: rotate(90deg);
+        }
+
+        .details-body {
+            padding: var(--spacing-xl);
+        }
+
+        .detail-section {
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .detail-section h3 {
+            color: var(--color-text);
+            font-size: var(--font-size-xl);
+            margin-bottom: var(--spacing-md);
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+        }
+
+        .detail-section h3 i {
+            color: var(--color-accent);
+        }
+
+        .detail-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-md);
+        }
+
+        .detail-item {
+            background: var(--color-bg-alt);
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius);
+            text-align: center;
+        }
+
+        .detail-item-icon {
+            width: 55px;
+            height: 55px;
+            background: linear-gradient(135deg, var(--color-accent), var(--color-accent-light));
+            color: white;
+            border-radius: var(--border-radius);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto var(--spacing-md);
+            font-size: 1.5rem;
+        }
+
+        .detail-item h4 {
+            color: var(--color-text-light);
+            font-size: var(--font-size-sm);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .detail-item p {
+            color: var(--color-text);
+            font-weight: 600;
+            font-size: var(--font-size-lg);
+        }
+
+        .material-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .material-list li {
+            padding: var(--spacing-sm);
+            background: var(--color-bg-alt);
+            border-radius: var(--border-radius);
+            margin-bottom: var(--spacing-xs);
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+        }
+
+        .material-list li i {
+            color: var(--color-accent);
+        }
+
+        .testimonial-box {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(96, 165, 250, 0.05));
+            border-left: 4px solid var(--color-accent);
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius);
+        }
+
+        .testimonial-box p {
+            font-style: italic;
+            color: var(--color-text);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--color-text);
+        }
+
+        /* ===== TESTIMONIALS ===== */
+        .testimonials-section {
+            padding: var(--spacing-2xl) 0;
+            background: var(--color-primary);
+        }
+
+        .testimonials-section .section-label {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+
+        .testimonials-section .section-title {
+            color: white;
+        }
+
+        .testimonials-section .section-desc {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: var(--spacing-lg);
+        }
+
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: var(--spacing-xl);
+            border-radius: var(--border-radius-lg);
+            transition: all var(--transition-base);
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .stars {
+            color: #fbbf24;
+            font-size: 1.2rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .testimonial-text {
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .testimonial-author-section {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+            padding-top: var(--spacing-md);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .author-info h4 {
+            color: white;
+            font-size: var(--font-size-lg);
+        }
+
+        .author-info p {
+            font-size: var(--font-size-sm);
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--color-secondary);
+            color: white;
+            padding: var(--spacing-2xl) 0 var(--spacing-lg);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-xl);
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .footer-section h3 {
+            font-size: var(--font-size-xl);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.7);
+            display: block;
+            margin-bottom: var(--spacing-sm);
+            transition: all var(--transition-base);
+        }
+
+        .footer-section a:hover {
+            color: var(--color-accent-light);
+            transform: translateX(5px);
+        }
+
+        .social-links {
+            display: flex;
+            gap: var(--spacing-sm);
+            margin-top: var(--spacing-md);
+        }
+
+        .social-link {
+            width: 48px;
+            height: 48px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: var(--border-radius);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.4s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .social-link::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: opacity 0.4s;
+            z-index: 0;
+        }
+
+        .social-link i {
+            position: relative;
+            z-index: 1;
+            transition: all 0.4s;
+        }
+
+        .social-link:hover {
+            transform: translateY(-8px) scale(1.05);
+        }
+
+        .social-link:hover::before {
+            opacity: 1;
+        }
+
+        .social-link:hover i {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .social-link.facebook:hover::before { background: linear-gradient(135deg, #1877F2, #4267B2); }
+        .social-link.instagram:hover::before { background: linear-gradient(135deg, #E1306C, #C13584); }
+        .social-link.linkedin:hover::before { background: linear-gradient(135deg, #0077B5, #00A0DC); }
+        .social-link.youtube:hover::before { background: linear-gradient(135deg, #FF0000, #CC0000); }
+        .social-link.pinterest:hover::before { background: linear-gradient(135deg, #E60023, #BD081C); }
+
+        .newsletter-form {
+            display: flex;
+            gap: var(--spacing-sm);
+            margin-top: var(--spacing-md);
+        }
+
+        .newsletter-input {
+            flex: 1;
+            padding: 0.9rem 1.3rem;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50px;
+            color: white;
+        }
+
+        .newsletter-input:focus {
+            outline: none;
+            border-color: var(--color-accent);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .newsletter-btn {
+            padding: 0.9rem 2rem;
+            background: linear-gradient(135deg, var(--color-accent), var(--color-accent-light));
+            border-radius: 50px;
+            color: white;
+            font-weight: 600;
+            transition: all var(--transition-base);
+        }
+
+        .newsletter-btn:hover {
+            transform: scale(1.05);
+        }
+
+        .footer-bottom {
+            padding-top: var(--spacing-lg);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        /* ===== WHATSAPP ===== */
+        .whatsapp-float {
+            position: fixed;
+            bottom: var(--spacing-lg);
+            right: var(--spacing-lg);
+            width: 65px;
+            height: 65px;
+            background: linear-gradient(135deg, #25D366, #20ba5a);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+            z-index: 1500;
+            transition: all var(--transition-base);
+            animation: pulse 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4); }
+            50% { box-shadow: 0 10px 40px rgba(37, 211, 102, 0.7); }
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1024px) {
+            .lightbox-nav.prev { left: 1rem; }
+            .lightbox-nav.next { right: 1rem; }
+            .lightbox-toolbar { top: auto; bottom: -70px; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-list {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                height: 100vh;
+                width: 80%;
+                max-width: 400px;
+                background: rgba(15, 23, 42, 0.98);
+                backdrop-filter: blur(20px);
+                flex-direction: column;
+                padding: var(--spacing-2xl) var(--spacing-lg);
+                gap: var(--spacing-lg);
+                transition: right var(--transition-base);
+                align-items: flex-start;
+                overflow-y: auto;
+            }
+
+            .nav-list.active {
+                right: 0;
+            }
+
+            .mobile-toggle {
+                display: flex;
+            }
+
+            .theme-controls .btn-cta {
+                display: none;
+            }
+
+            .search-container {
+                grid-template-columns: 1fr;
+            }
+
+            .categories-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .lightbox-info {
+                grid-template-columns: 1fr;
+            }
+
+            .lightbox-actions {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .lightbox-btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="/" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-gem"></i>
+                </div>
+                <span>DammamGlass</span>
+            </a>
+
+            <nav class="nav">
+                <ul class="nav-list" id="navList">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#categories" class="nav-link">Categories</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="theme-controls">
+                    <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="btn-cta" onclick="scrollToSection('contact')">Get Quote</button>
+                </div>
+
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-slider" id="heroSlider">
+            <div class="hero-slide active">
+                <img src="./images/heroes/hero-1.jpg" alt="Modern glass facade" loading="eager">
+            </div>
+            <div class="hero-slide">
+                <img src="./images/heroes/hero-2.jpg" alt="Commercial glass" loading="lazy">
+            </div>
+            <div class="hero-slide">
+                <img src="./images/heroes/hero-3.jpg" alt="Residential glass" loading="lazy">
+            </div>
+        </div>
+
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-award"></i>
+                <span>15+ Years Excellence</span>
+            </div>
+            <h1>
+                Premium Glass Design<br>
+                <span class="hero-gradient-text">Elevated</span>
+            </h1>
+            <p>Transform spaces with luxury glass solutions. Browse 4,000+ completed projects across 20 specialized categories.</p>
+            <div class="hero-actions">
+                <button class="btn btn-primary" onclick="scrollToSection('categories')">
+                    <span>Explore Portfolio</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <button class="btn btn-secondary" onclick="scrollToSection('contact')">
+                    <i class="fas fa-phone"></i>
+                    <span>Free Consultation</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="hero-controls" id="heroControls"></div>
+    </section>
+
+    <!-- Search -->
+    <section class="search-section" id="search">
+        <div class="container search-container">
+            <div class="search-wrapper">
+                <i class="fas fa-search search-icon"></i>
+                <input type="search" class="search-input" id="searchInput" placeholder="Search by image ID, category, or keyword...">
+            </div>
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-grid"></i>
+                    All Projects
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories-section" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Expertise</span>
+                <h2 class="section-title">20 Specialized Categories</h2>
+                <p class="section-desc">Explore our comprehensive portfolio featuring over 4,000 completed projects</p>
+            </div>
+            <div class="categories-grid" id="categoriesGrid"></div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Client Success Stories</span>
+                <h2 class="section-title">Trusted by Thousands</h2>
+                <p class="section-desc">Discover why clients choose us for their glass projects</p>
+            </div>
+            <div class="testimonials-grid" id="testimonialsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>EliteGlass Works</h3>
+                <p>Leading glass design and installation company delivering premium solutions since 2008.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="social-link instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-link linkedin">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="social-link youtube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="#" class="social-link pinterest">
+                        <i class="fab fa-pinterest-p"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> info@eliteglass.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Design Boulevard, Glass City</p>
+                <p><i class="fas fa-clock"></i> Mon-Fri: 8AM-6PM</p>
+            </div>
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p>Subscribe for exclusive updates and offers.</p>
+                <form class="newsletter-form" onsubmit="return handleNewsletter(event)">
+                    <input type="email" class="newsletter-input" placeholder="Your email" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 EliteGlass Works. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Gallery Modal -->
+    <div class="modal" id="galleryModal">
+        <div class="modal-header">
+            <h2 class="modal-title" id="modalTitle">Gallery</h2>
+            <button class="modal-close" onclick="closeGallery()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="gallery-container">
+            <div class="gallery-grid" id="galleryGrid"></div>
+            <div class="loading-spinner" id="loadingSpinner" style="display: none;">
+                <div class="spinner"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-wrapper">
+            <div class="lightbox-toolbar">
+                <button class="lightbox-tool-btn" onclick="zoomImage()" title="Zoom">
+                    <i class="fas fa-search-plus"></i>
+                </button>
+                <button class="lightbox-tool-btn" onclick="rotateImage()" title="Rotate">
+                    <i class="fas fa-redo"></i>
+                </button>
+                <button class="lightbox-tool-btn" onclick="downloadImage()" title="Download">
+                    <i class="fas fa-download"></i>
+                </button>
+            </div>
+            <button class="lightbox-close" onclick="closeLightbox()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="lightbox-image-container">
+                <button class="lightbox-nav prev" onclick="prevImage()">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <img src="" alt="" class="lightbox-img" id="lightboxImg">
+                <button class="lightbox-nav next" onclick="nextImage()">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            <div class="lightbox-info">
+                <div class="lightbox-details">
+                    <h3 id="lightboxTitle">Image Title</h3>
+                    <p id="lightboxCategory">Category</p>
+                </div>
+                <div class="lightbox-actions">
+                    <button class="lightbox-btn whatsapp" onclick="shareWhatsApp()">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Share</span>
+                    </button>
+                    <button class="lightbox-btn" onclick="showDetails()">
+                        <i class="fas fa-info-circle"></i>
+                        <span>Details</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Details Modal -->
+    <div class="details-modal" id="detailsModal">
+        <div class="details-content">
+            <div class="details-header">
+                <div>
+                    <h2 id="detailsTitle">Project Details</h2>
+                    <p id="detailsSubtitle">Complete information</p>
+                </div>
+                <button class="details-close" onclick="closeDetails()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="details-body">
+                <div class="detail-section">
+                    <h3><i class="fas fa-info-circle"></i> Overview</h3>
+                    <p id="projectOverview">Premium glass installation featuring cutting-edge design.</p>
+                </div>
+                <div class="detail-grid">
+                    <div class="detail-item">
+                        <div class="detail-item-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h4>Type</h4>
+                        <p id="projectType">Commercial</p>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-item-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <h4>Budget</h4>
+                        <p id="projectBudget">$8K - $25K</p>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-item-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4>Duration</h4>
+                        <p id="projectDuration">4-8 Weeks</p>
+                    </div>
+                </div>
+                <div class="detail-section">
+                    <h3><i class="fas fa-tools"></i> Materials</h3>
+                    <ul class="material-list">
+                        <li><i class="fas fa-check-circle"></i> Tempered Safety Glass (12mm)</li>
+                        <li><i class="fas fa-check-circle"></i> Premium Aluminum Framework</li>
+                        <li><i class="fas fa-check-circle"></i> Stainless Steel Hardware</li>
+                        <li><i class="fas fa-check-circle"></i> UV-Resistant Coating</li>
+                    </ul>
+                </div>
+                <div class="detail-section">
+                    <h3><i class="fas fa-quote-left"></i> Client Feedback</h3>
+                    <div class="testimonial-box">
+                        <p id="projectFeedback">"Absolutely stunning work! Exceeded all expectations."</p>
+                        <div class="testimonial-author" id="feedbackAuthor">— Sarah Mitchell</div>
+                    </div>
+                </div>
+                <button class="btn btn-primary" onclick="shareWhatsApp()" style="width: 100%; margin-top: var(--spacing-lg);">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>WhatsApp This Project</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/15551234567?text=Hi!%20I'm%20interested%20in%20your%20glass%20projects" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- AOS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+    <!-- Main Script -->
+    <script>
+        // Data
+        const categories = [
+            { 
+                id: 1, 
+                name: 'Residential Windows', 
+                desc: 'Custom window solutions', 
+                count: 45, 
+                image: './images/categories/residential-windows.jpg' 
+            },
+            { 
+                id: 2, 
+                name: 'Commercial Facades', 
+                desc: 'Modern glass facades', 
+                count: 32, 
+                image: './images/categories/commercial-facades.jpg' 
+            },
+            { 
+                id: 3, 
+                name: 'Glass Doors', 
+                desc: 'Elegant entrance solutions', 
+                count: 28, 
+                image: './images/categories/glass-doors.jpg' 
+            },
+            { 
+                id: 4, 
+                name: 'Shower Enclosures', 
+                desc: 'Luxury bathroom glass', 
+                count: 36, 
+                image: './images/categories/shower-enclosures.jpg' 
+            },
+            { 
+                id: 5, 
+                name: 'Glass Railings', 
+                desc: 'Safety with style', 
+                count: 41, 
+                image: './images/categories/glass-railings.jpg' 
+            },
+            { 
+                id: 6, 
+                name: 'Skylights', 
+                desc: 'Natural lighting solutions', 
+                count: 25, 
+                image: './images/categories/skylights.jpg' 
+            },
+            { 
+                id: 7, 
+                name: 'Glass Partitions', 
+                desc: 'Office dividers', 
+                count: 38, 
+                image: './images/categories/glass-partitions.jpg' 
+            },
+            { 
+                id: 8, 
+                name: 'Mirrors & Decorative', 
+                desc: 'Custom decorative glass', 
+                count: 29, 
+                image: './images/categories/mirrors-decorative.jpg' 
+            },
+            { 
+                id: 9, 
+                name: 'Glass Balustrades', 
+                desc: 'Premium systems', 
+                count: 33, 
+                image: './images/categories/glass-balustrades.jpg' 
+            },
+            { 
+                id: 10, 
+                name: 'Storefront Glass', 
+                desc: 'Commercial storefronts', 
+                count: 27, 
+                image: './images/categories/storefront-glass.jpg' 
+            },
+            { 
+                id: 11, 
+                name: 'Glass Canopies', 
+                desc: 'Weather protection', 
+                count: 22, 
+                image: './images/categories/glass-canopies.jpg' 
+            },
+            { 
+                id: 12, 
+                name: 'Curved Glass', 
+                desc: 'Custom curved work', 
+                count: 18, 
+                image: './images/categories/curved-glass.jpg' 
+            },
+            { 
+                id: 13, 
+                name: 'Frosted & Etched', 
+                desc: 'Privacy glass', 
+                count: 31, 
+                image: './images/categories/frosted-etched.jpg' 
+            },
+            { 
+                id: 14, 
+                name: 'Laminated Glass', 
+                desc: 'Safety solutions', 
+                count: 26, 
+                image: './images/categories/laminated-glass.jpg' 
+            },
+            { 
+                id: 15, 
+                name: 'Tempered Glass', 
+                desc: 'High-strength glass', 
+                count: 34, 
+                image: './images/categories/tempered-glass.jpg' 
+            },
+            { 
+                id: 16, 
+                name: 'Smart Glass', 
+                desc: 'Switchable privacy', 
+                count: 19, 
+                image: './images/categories/smart-glass.jpg' 
+            },
+            { 
+                id: 17, 
+                name: 'Glass Floors', 
+                desc: 'Transparent flooring', 
+                count: 15, 
+                image: './images/categories/glass-floors.jpg' 
+            },
+            { 
+                id: 18, 
+                name: 'Aquarium Glass', 
+                desc: 'Custom aquariums', 
+                count: 12, 
+                image: './images/categories/aquarium-glass.jpg' 
+            },
+            { 
+                id: 19, 
+                name: 'Glass Staircases', 
+                desc: 'Modern floating stairs', 
+                count: 23, 
+                image: './images/categories/glass-staircases.jpg' 
+            },
+            { 
+                id: 20, 
+                name: 'Custom Projects', 
+                desc: 'Bespoke solutions', 
+                count: 47, 
+                image: './images/categories/custom-projects.jpg' 
+            }
+        ];
+
+        const testimonials = [
+            { text: "The team at EliteGlass transformed our office with a stunning glass facade. Quality is exceptional!", author: "Jennifer Martinez", role: "CEO, TechVision Inc.", avatar: "./images/avatars/client-1.jpg" },
+            { text: "Our new glass staircase is breathtaking. It's become the centerpiece of our home. Outstanding!", author: "David Chen", role: "Homeowner", avatar: "./images/avatars/client-2.jpg" },
+            { text: "Working with EliteGlass was a pleasure. They delivered on time and exceeded expectations.", author: "Emily Rodriguez", role: "Property Developer", avatar: "./images/avatars/client-3.jpg" }
+        ];
+
+        // Gallery Images Data
+        const galleryImages = {
+            1: [ // Residential Windows
+                { id: 'RES-0001', src: './images/gallery/res-0001.jpg', category: 'Residential Windows' },
+                { id: 'RES-0002', src: './images/gallery/res-0002.jpg', category: 'Residential Windows' },
+                { id: 'RES-0003', src: './images/gallery/res-0003.jpg', category: 'Residential Windows' }
+            ],
+            2: [ // Commercial Facades
+                { id: 'COM-0001', src: './images/gallery/com-0001.jpg', category: 'Commercial Facades' },
+                { id: 'COM-0002', src: './images/gallery/com-0002.jpg', category: 'Commercial Facades' },
+                { id: 'COM-0003', src: './images/gallery/com-0003.jpg', category: 'Commercial Facades' }
+            ],
+            3: [ // Glass Doors
+                { id: 'DOR-0001', src: './images/gallery/dor-0001.jpg', category: 'Glass Doors' },
+                { id: 'DOR-0002', src: './images/gallery/dor-0002.jpg', category: 'Glass Doors' },
+                { id: 'DOR-0003', src: './images/gallery/dor-0003.jpg', category: 'Glass Doors' }
+            ],
+            4: [ // Shower Enclosures
+                { id: 'SHW-0001', src: './images/gallery/shw-0001.jpg', category: 'Shower Enclosures' },
+                { id: 'SHW-0002', src: './images/gallery/shw-0002.jpg', category: 'Shower Enclosures' },
+                { id: 'SHW-0003', src: './images/gallery/shw-0003.jpg', category: 'Shower Enclosures' }
+            ],
+            5: [ // Glass Railings
+                { id: 'RAL-0001', src: './images/gallery/ral-0001.jpg', category: 'Glass Railings' },
+                { id: 'RAL-0002', src: './images/gallery/ral-0002.jpg', category: 'Glass Railings' },
+                { id: 'RAL-0003', src: './images/gallery/ral-0003.jpg', category: 'Glass Railings' }
+            ],
+            // অন্যান্য ক্যাটাগরির জন্য এভাবে যোগ করুন...
+            20: [ // Custom Projects
+                { id: 'CUS-0001', src: './images/gallery/cus-0001.jpg', category: 'Custom Projects' },
+                { id: 'CUS-0002', src: './images/gallery/cus-0002.jpg', category: 'Custom Projects' },
+                { id: 'CUS-0003', src: './images/gallery/cus-0003.jpg', category: 'Custom Projects' }
+            ]
+        };
+
+        // State
+        let currentCategory = null;
+        let currentImages = [];
+        let currentIndex = 0;
+        let imageRotation = 0;
+        let isZoomed = false;
+        let heroSlideIndex = 0;
+        let loadedImageCount = 0;
+
+        // Init
+        document.addEventListener('DOMContentLoaded', () => {
+            AOS.init({ duration: 800, once: true });
+            renderCategories();
+            renderTestimonials();
+            setupEventListeners();
+            startHeroSlider();
+            checkTheme();
+        });
+
+        // Header scroll
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            header.classList.toggle('scrolled', window.scrollY > 100);
+        });
+
+        // Event listeners
+        function setupEventListeners() {
+            document.getElementById('mobileToggle').addEventListener('click', toggleMobile);
+            document.getElementById('searchInput').addEventListener('input', handleSearch);
+            document.getElementById('themeToggle').addEventListener('click', toggleTheme);
+            document.addEventListener('keydown', handleKeyboard);
+            
+            // Close on outside click
+            ['galleryModal', 'lightbox', 'detailsModal'].forEach(id => {
+                document.getElementById(id).addEventListener('click', (e) => {
+                    if (e.target.id === id) {
+                        if (id === 'galleryModal') closeGallery();
+                        if (id === 'lightbox') closeLightbox();
+                        if (id === 'detailsModal') closeDetails();
+                    }
+                });
+            });
+        }
+
+        // Mobile menu
+        function toggleMobile() {
+            const navList = document.getElementById('navList');
+            const toggle = document.getElementById('mobileToggle');
+            navList.classList.toggle('active');
+            toggle.classList.toggle('active');
+        }
+
+        // Theme
+        function checkTheme() {
+            const saved = localStorage.getItem('theme');
+            if (saved) {
+                document.documentElement.setAttribute('data-theme', saved);
+                updateThemeIcon(saved);
+            }
+        }
+
+        function toggleTheme() {
+            const current = document.documentElement.getAttribute('data-theme');
+            const newTheme = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateThemeIcon(newTheme);
+        }
+
+        function updateThemeIcon(theme) {
+            const icon = document.querySelector('#themeToggle i');
+            icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+        }
+
+        // Hero slider
+        function startHeroSlider() {
+            const slides = document.querySelectorAll('.hero-slide');
+            const controls = document.getElementById('heroControls');
+            
+            slides.forEach((_, i) => {
+                const dot = document.createElement('button');
+                dot.className = 'hero-dot' + (i === 0 ? ' active' : '');
+                dot.onclick = () => goToSlide(i);
+                controls.appendChild(dot);
+            });
+
+            setInterval(() => {
+                slides[heroSlideIndex].classList.remove('active');
+                document.querySelectorAll('.hero-dot')[heroSlideIndex].classList.remove('active');
+                heroSlideIndex = (heroSlideIndex + 1) % slides.length;
+                slides[heroSlideIndex].classList.add('active');
+                document.querySelectorAll('.hero-dot')[heroSlideIndex].classList.add('active');
+            }, 5000);
+        }
+
+        function goToSlide(index) {
+            const slides = document.querySelectorAll('.hero-slide');
+            const dots = document.querySelectorAll('.hero-dot');
+            slides[heroSlideIndex].classList.remove('active');
+            dots[heroSlideIndex].classList.remove('active');
+            heroSlideIndex = index;
+            slides[heroSlideIndex].classList.add('active');
+            dots[heroSlideIndex].classList.add('active');
+        }
+
+        // Render
+        function renderCategories() {
+            const grid = document.getElementById('categoriesGrid');
+            grid.innerHTML = categories.map((cat, i) => `
+                <div class="category-card" data-aos="fade-up" data-aos-delay="${i * 50}" onclick="openCategory(${cat.id})">
+                    <div class="category-image">
+                        <img src="${cat.image}" alt="${cat.name}" loading="lazy">
+                        <div class="category-badge">${cat.count}+ Projects</div>
+                    </div>
+                    <div class="category-content">
+                        <h3 class="category-title">${cat.name}</h3>
+                        <p class="category-desc">${cat.desc}</p>
+                        <div class="category-footer">
+                            <span class="category-meta">View Gallery</span>
+                            <div class="category-arrow">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderTestimonials() {
+            const grid = document.getElementById('testimonialsGrid');
+            grid.innerHTML = testimonials.map((t, i) => `
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="${i * 100}">
+                    <div class="stars">
+                        ${'<i class="fas fa-star"></i>'.repeat(5)}
+                    </div>
+                    <p class="testimonial-text">"${t.text}"</p>
+                    <div class="testimonial-author-section">
+                        <img src="${t.avatar}" alt="${t.author}" class="author-avatar">
+                        <div class="author-info">
+                            <h4>${t.author}</h4>
+                            <p>${t.role}</p>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Search
+        function handleSearch(e) {
+            const term = e.target.value.toLowerCase();
+            document.querySelectorAll('.category-card').forEach((card, i) => {
+                const cat = categories[i];
+                const matches = cat.name.toLowerCase().includes(term) || cat.desc.toLowerCase().includes(term);
+                card.style.display = matches ? 'block' : 'none';
+            });
+        }
+
+        // Gallery
+        function openCategory(catId) {
+            currentCategory = categories.find(c => c.id === catId);
+            document.getElementById('modalTitle').textContent = currentCategory.name;
+            
+            // গ্যালারি ইমেজ সেট করুন
+            currentImages = galleryImages[catId] || [];
+            
+            loadedImageCount = 0;
+            document.getElementById('galleryGrid').innerHTML = '';
+            
+            if (currentImages.length > 0) {
+                renderGallery(0, Math.min(40, currentImages.length));
+            } else {
+                document.getElementById('galleryGrid').innerHTML = '<p style="text-align: center; padding: 2rem; color: var(--color-text-light);">No images available for this category yet.</p>';
+            }
+            
+            document.getElementById('galleryModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeGallery() {
+            document.getElementById('galleryModal').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        function renderGallery(start, count) {
+            const grid = document.getElementById('galleryGrid');
+            const end = Math.min(start + count, currentImages.length);
+            
+            for (let i = start; i < end; i++) {
+                const img = currentImages[i];
+                const div = document.createElement('div');
+                div.className = 'gallery-item';
+                div.onclick = () => openLightbox(i);
+                div.innerHTML = `
+                    <img src="${img.src}" alt="${img.id}" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-id">${img.id}</span>
+                    </div>
+                `;
+                grid.appendChild(div);
+            }
+            
+            loadedImageCount = end;
+        }
+
+        function setupInfiniteScroll() {
+            const spinner = document.getElementById('loadingSpinner');
+            const observer = new IntersectionObserver((entries) => {
+                if (entries[0].isIntersecting && loadedImageCount < currentImages.length) {
+                    spinner.style.display = 'flex';
+                    setTimeout(() => {
+                        renderGallery(loadedImageCount, 40);
+                        spinner.style.display = 'none';
+                    }, 500);
+                }
+            }, { threshold: 0.1 });
+            observer.observe(spinner);
+        }
+
+        // Lightbox
+        function openLightbox(index) {
+            currentIndex = index;
+            updateLightbox();
+            document.getElementById('lightbox').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+            document.body.style.overflow = 'hidden';
+            imageRotation = 0;
+            isZoomed = false;
+            document.getElementById('lightboxImg').style.transform = '';
+            document.getElementById('lightboxImg').classList.remove('zoomed');
+        }
+
+        function updateLightbox() {
+            const img = currentImages[currentIndex];
+            document.getElementById('lightboxImg').src = img.src;
+            document.getElementById('lightboxTitle').textContent = `Image ID: ${img.id}`;
+            document.getElementById('lightboxCategory').textContent = img.category;
+        }
+
+        function prevImage() {
+            currentIndex = (currentIndex - 1 + currentImages.length) % currentImages.length;
+            updateLightbox();
+        }
+
+        function nextImage() {
+            currentIndex = (currentIndex + 1) % currentImages.length;
+            updateLightbox();
+        }
+
+        function zoomImage() {
+            const img = document.getElementById('lightboxImg');
+            isZoomed = !isZoomed;
+            img.classList.toggle('zoomed', isZoomed);
+        }
+
+        function rotateImage() {
+            imageRotation = (imageRotation + 90) % 360;
+            const img = document.getElementById('lightboxImg');
+            const scale = isZoomed ? 1.5 : 1;
+            img.style.transform = `rotate(${imageRotation}deg) scale(${scale})`;
+        }
+
+        function downloadImage() {
+            const img = currentImages[currentIndex];
+            const a = document.createElement('a');
+            a.href = img.src;
+            a.download = `${img.id}.jpg`;
+            a.click();
+        }
+
+        // Details
+        function showDetails() {
+            const img = currentImages[currentIndex];
+            document.getElementById('detailsTitle').textContent = `${img.id} - ${img.category}`;
+            document.getElementById('detailsSubtitle').textContent = img.category;
+            
+            const types = ['Residential', 'Commercial', 'Custom'];
+            const budgets = ['$5K-$15K', '$8K-$25K', '$10K-$35K'];
+            const durations = ['2-4 Weeks', '3-6 Weeks', '4-8 Weeks'];
+            
+            document.getElementById('projectType').textContent = types[Math.floor(Math.random() * types.length)];
+            document.getElementById('projectBudget').textContent = budgets[Math.floor(Math.random() * budgets.length)];
+            document.getElementById('projectDuration').textContent = durations[Math.floor(Math.random() * durations.length)];
+            document.getElementById('projectOverview').textContent = `Premium ${img.category.toLowerCase()} installation featuring cutting-edge design and superior craftsmanship.`;
+            
+            const feedbacks = [
+                { text: "Absolutely stunning work! Exceeded all expectations.", author: "Sarah Mitchell, Developer" },
+                { text: "Outstanding quality and service. Highly recommend!", author: "Michael Thompson, Owner" },
+                { text: "The craftsmanship is impeccable. Great value!", author: "Jennifer Lee, Architect" }
+            ];
+            const fb = feedbacks[Math.floor(Math.random() * feedbacks.length)];
+            document.getElementById('projectFeedback').textContent = `"${fb.text}"`;
+            document.getElementById('feedbackAuthor').textContent = `— ${fb.author}`;
+            
+            document.getElementById('detailsModal').classList.add('active');
+        }
+
+        function closeDetails() {
+            document.getElementById('detailsModal').classList.remove('active');
+        }
+
+        // WhatsApp
+        function shareWhatsApp() {
+            const img = currentImages[currentIndex];
+            const msg = `Hi! I'm interested in this glass project:\n\n📋 Project: ${img.id}\n🔹 Category: ${img.category}\n🏢 EliteGlass Works\n\nPlease send me more details and a quote.`;
+            window.open(`https://wa.me/15551234567?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+
+        // Newsletter
+        function handleNewsletter(e) {
+            e.preventDefault();
+            const email = e.target.querySelector('input').value;
+            alert(`✓ Success! Subscribed with ${email}`);
+            e.target.reset();
+            return false;
+        }
+
+        // Keyboard
+        function handleKeyboard(e) {
+            const lightbox = document.getElementById('lightbox');
+            if (lightbox.classList.contains('active')) {
+                if (e.key === 'ArrowLeft') prevImage();
+                if (e.key === 'ArrowRight') nextImage();
+                if (e.key === 'Escape') closeLightbox();
+                if (e.key === 'z' || e.key === 'Z') zoomImage();
+                if (e.key === 'r' || e.key === 'R') rotateImage();
+            }
+            if (document.getElementById('galleryModal').classList.contains('active') && e.key === 'Escape') {
+                closeGallery();
+            }
+            if (document.getElementById('detailsModal').classList.contains('active') && e.key === 'Escape') {
+                closeDetails();
+            }
+        }
+
+        // Smooth scroll
+        function scrollToSection(id) {
+            const el = document.getElementById(id);
+            if (el) {
+                const offset = 80;
+                const pos = el.getBoundingClientRect().top + window.pageYOffset - offset;
+                window.scrollTo({ top: pos, behavior: 'smooth' });
+            }
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && href.length > 1) {
+                    e.preventDefault();
+                    scrollToSection(href.substring(1));
+                }
+            });
+        });
+
+        // Service Worker
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js').catch(() => {});
+            });
+        }
+
+        console.log('%c🏢 EliteGlass Works', 'color: #3b82f6; font-size: 20px; font-weight: bold;');
+        console.log('%c✨ Production-Ready Portfolio', 'color: #10b981; font-size: 14px;');
+    </script>
+
+    <!-- JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "EliteGlass Works",
+        "description": "Premium glass design and installation company",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "123 Design Boulevard",
+            "addressLocality": "Glass City",
+            "postalCode": "10001"
+        },
+        "telephone": "+1-555-123-4567",
+        "email": "info@eliteglass.com",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "487"
+        }
+    }
+    </script>
+</body>
+</html>
